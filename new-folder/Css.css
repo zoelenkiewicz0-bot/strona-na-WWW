@@ -1,0 +1,150 @@
+/*css file*/
+
+body{;
+  /*border-style:dotted;*/
+  margin:0;
+  
+}
+
+.nav{
+	background: rgba(70, 114, 176,0.95);
+	position: relative;
+	height:85px;
+	overflow:hidden;
+	display:flex;
+	justify-content:center;
+}
+.button{
+	width:200px;
+	display:flex;
+	height:80px;
+	margin-top:auto;
+	justify-content:center;
+	align-items:center;
+	float:left
+	
+}
+
+.header_button{
+	width:150px;
+	display:flex;
+	height:80px;
+	margin-top:auto;
+	justify-content:center;
+	align-items:center;
+	float:left
+	
+}
+
+.button:hover{
+	background: rgba(79, 70, 176,0.6);
+	border-left:inset;
+	border-bottom:inset;
+	border-color:rgba(132, 70, 176,1);
+	border-width:5px;
+	
+}
+.header_button:hover{
+	background: rgba(79, 70, 176,0.6);
+	border-left:inset;
+	border-bottom:inset;
+	border-color:rgba(132, 70, 176,1);
+	border-width:5px;
+	
+}
+.button:active{
+	border-left:none;
+	border-bottom:none;
+	border-top:inset;
+	border-right:inset;
+	border-color:rgba(132, 70, 176,1);
+	border-width:5px;
+	
+}
+.header{
+	
+	display:flex;
+	justify-content:center;
+	width:20%;
+	height:80px;
+	float:right;
+	margin-top:4%;
+	margin-right:10%;
+	background-color: rgba(132, 70, 176,0.8);
+	padding:2%;
+	border-left:inset;
+	border-bottom:inset;
+	border-color:rgba(79, 70, 176,1);
+	border-width:5px;
+	
+}
+
+#main{
+	
+	width:50%;
+	min-height:610px;
+	margin-left:10%;
+	margin-top:4%;
+	text-align:center;
+	background-color:rgba(132, 70, 176,0.8);
+	border-left:inset;
+	border-bottom:inset;
+	border-color:rgba(79, 70, 176,1);
+	border-width:10px;
+
+}
+#section{
+	background-color:rgba(79, 70, 176,1);
+}
+
+
+/* tak nie robic XDDD */
+#frame{
+	width:115%;
+	height:390px;
+	margin-top:-30px;
+	margin-left:-30px;
+	}
+
+.info{
+	
+	padding:2%;
+	border-left:inset;
+	border-bottom:inset;
+	border-color:rgba(79, 70, 176,1);
+	border-width:5px;
+	margin-right:-24.4%;
+	width:20%;
+	height:330px;
+	float:right;
+	margin-top:15%;
+	background-color:rgba(132, 70, 176,0.8);
+	
+}
+
+
+#footer{
+	
+	border-top:inset;
+	border-right:inset;
+	border-width:10px;
+	border-color:rgba(132, 70, 176,0.4);
+	justify-content:center;
+	display:flex;
+	align-items:center;
+	position: relative;
+	background-color:rgba(79, 70, 176,0.94);
+	margin-top:4%;
+	padding:60px;
+	
+}
+
+
+
+.lekarz{
+	
+	border-top:inset;
+	border-right:inset;
+	border-bottom:inset;
+	border-color:rgba(79, 70, 176,1);
+}
